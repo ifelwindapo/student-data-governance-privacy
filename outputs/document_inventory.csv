@@ -1,9 +1,9 @@
-title,url,status,characters
-IU IT-12 Security Categorization Procedure,https://informationsecurity.iu.edu/policies/standards/it12-procedure.html,retrieved,10739
-IU Data Classification,https://datamanagement.iu.edu/data-classifications/index.html,retrieved,4173
-IU Restricted Data,https://datamanagement.iu.edu/data-classifications/restricted-data.html,retrieved,1872
-IU Student Privacy,https://privacy.iu.edu/student/index.html,retrieved,2193
-IU FERPA Basics,https://ferpa.iu.edu/basics/index.html,retrieved,3442
-IU Privacy Principles,https://privacy.iu.edu/privacy-matters/principles.html,retrieved,789
-IU Security and Privacy Principles,https://informationsecurity.iu.edu/program/principles.html,retrieved,3385
-IU Data Classification Matrix,https://datamanagement.iu.edu/tools/matrix.html,retrieved,8
+title,url,status,http_status,characters,words,retrieved_at_utc
+IU IT-12 Security Categorization Procedure,https://informationsecurity.iu.edu/policies/standards/it12-procedure.html,retrieved,200,10739,1539,2026-12-14T17:21:28.879461+00:00
+IU Data Classification,https://datamanagement.iu.edu/data-classifications/index.html,retrieved,200,4173,608,2026-12-14T17:21:28.879461+00:00
+IU Restricted Data,https://datamanagement.iu.edu/data-classifications/restricted-data.html,retrieved,200,1872,271,2026-12-14T17:21:28.879461+00:00
+IU Student Privacy,https://privacy.iu.edu/student/index.html,retrieved,200,2193,350,2026-12-14T17:21:28.879461+00:00
+IU FERPA Basics,https://ferpa.iu.edu/basics/index.html,retrieved,200,3442,516,2026-12-14T17:21:28.879461+00:00
+IU Privacy Principles,https://privacy.iu.edu/privacy-matters/principles.html,retrieved,200,789,119,2026-12-14T17:21:28.879461+00:00
+IU Security and Privacy Principles,https://informationsecurity.iu.edu/program/principles.html,retrieved,200,3385,474,2026-12-14T17:21:28.879461+00:00
+IU Data Classification Matrix,https://datamanagement.iu.edu/tools/matrix.html,insufficient_text,200,8,2,2026-12-14T17:21:28.879461+00:00

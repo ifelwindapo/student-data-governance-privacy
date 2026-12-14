@@ -1,0 +1,43 @@
+document,category,count,occurrences_per_1000_words
+IU IT-12 Security Categorization Procedure,student_information,2,1.3
+IU IT-12 Security Categorization Procedure,privacy_and_consent,2,1.3
+IU IT-12 Security Categorization Procedure,security_and_access,30,19.49
+IU IT-12 Security Categorization Procedure,third_parties,1,0.65
+IU IT-12 Security Categorization Procedure,retention_and_use,4,2.6
+IU IT-12 Security Categorization Procedure,governance_and_accountability,47,30.54
+IU Data Classification,student_information,4,6.58
+IU Data Classification,privacy_and_consent,1,1.64
+IU Data Classification,security_and_access,4,6.58
+IU Data Classification,third_parties,1,1.64
+IU Data Classification,retention_and_use,6,9.87
+IU Data Classification,governance_and_accountability,16,26.32
+IU Restricted Data,student_information,4,14.76
+IU Restricted Data,privacy_and_consent,0,0.0
+IU Restricted Data,security_and_access,3,11.07
+IU Restricted Data,third_parties,2,7.38
+IU Restricted Data,retention_and_use,2,7.38
+IU Restricted Data,governance_and_accountability,6,22.14
+IU Student Privacy,student_information,4,11.43
+IU Student Privacy,privacy_and_consent,20,57.14
+IU Student Privacy,security_and_access,1,2.86
+IU Student Privacy,third_parties,0,0.0
+IU Student Privacy,retention_and_use,2,5.71
+IU Student Privacy,governance_and_accountability,1,2.86
+IU FERPA Basics,student_information,2,3.88
+IU FERPA Basics,privacy_and_consent,24,46.51
+IU FERPA Basics,security_and_access,0,0.0
+IU FERPA Basics,third_parties,0,0.0
+IU FERPA Basics,retention_and_use,0,0.0
+IU FERPA Basics,governance_and_accountability,1,1.94
+IU Privacy Principles,student_information,0,0.0
+IU Privacy Principles,privacy_and_consent,10,84.03
+IU Privacy Principles,security_and_access,1,8.4
+IU Privacy Principles,third_parties,1,8.4
+IU Privacy Principles,retention_and_use,3,25.21
+IU Privacy Principles,governance_and_accountability,0,0.0
+IU Security and Privacy Principles,student_information,0,0.0
+IU Security and Privacy Principles,privacy_and_consent,22,46.41
+IU Security and Privacy Principles,security_and_access,20,42.19
+IU Security and Privacy Principles,third_parties,2,4.22
+IU Security and Privacy Principles,retention_and_use,7,14.77
+IU Security and Privacy Principles,governance_and_accountability,7,14.77

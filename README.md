@@ -50,3 +50,30 @@ These measurements are exploratory and do not independently establish policy com
 How does Indiana University govern the collection, access, processing, sharing, and retention of student data across university-managed systems and third-party technology providers, and where do gaps in transparency or accountability emerge?
 
 
+## Research Visualizations
+
+This project includes visual representations of institutional policy terminology and student data governance relationships.
+
+### 1. Policy Term Frequency
+
+Displays the most frequently occurring governance-related terms across the analyzed IU policy documents.
+
+![Policy Term Frequency](outputs/term_frequency.png)
+
+### 2. Governance Category Frequency
+
+Compares the frequency of keywords across six predefined data governance categories.
+
+![Governance Category Frequency](outputs/category_frequency.png)
+
+### 3. Policy Governance Heatmap
+
+Compares normalized governance keyword frequencies across individual institutional policy documents.
+
+![Policy Governance Heatmap](outputs/policy_governance_heatmap.png)
+
+### 4. Conceptual Student Data Flow
+
+Illustrates potential relationships between students, university systems, authorized users, third-party services, and governance controls.
+
+![Conceptual Student Data Flow](outputs/conceptual_data_flow.png)

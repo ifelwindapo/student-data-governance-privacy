@@ -49,9 +49,4 @@ These measurements are exploratory and do not independently establish policy com
 ## Research question
 How does Indiana University govern the collection, access, processing, sharing, and retention of student data across university-managed systems and third-party technology providers, and where do gaps in transparency or accountability emerge?
 
-## Suggested next steps
-1. Run the script and preserve the generated outputs.
-2. Read policy sections in context, especially DM-01, DM-02, IT-12, FERPA and relevant student privacy notices.
-3. Select specific third-party services only where IU publicly identifies the relationship and the service's relevant privacy terms are available.
-4. Compare policy statements with public notices and contracts; do not claim a data transfer occurs without evidence.
-5. Record retrieval date, page title, URL, and any limitations.
+

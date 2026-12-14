@@ -21,14 +21,30 @@ pip install -r requirements.txt
 python src/analyze_policies.py
 ```
 
-## Outputs
-The script creates:
-- `outputs/document_inventory.csv`
-- `outputs/term_frequencies.csv`
-- `outputs/category_frequencies.csv`
-- `outputs/term_frequency.png`
 
-Network access is required to retrieve the public webpages. If a page changes or blocks automated retrieval, the inventory records an error; inspect the page manually and document the limitation.
+## Outputs
+
+The Python analysis generates the following outputs:
+
+| File | Description |
+|---|---|
+| `document_inventory.csv` | Records retrieved documents, extraction status, and document metadata. |
+| `term_frequencies.csv` | Displays the frequency of selected governance-related terms. |
+| `category_frequencies.csv` | Summarizes keyword occurrences across governance categories. |
+| `document_category_frequencies.csv` | Compares governance categories across individual policy documents. |
+| `term_frequency.png` | Visualizes the most frequently occurring policy terms. |
+| `category_frequency.png` | Visualizes keyword frequencies across governance categories. |
+
+### Normalized Frequency Analysis
+
+The project calculates keyword occurrences per 1,000 extracted words to support comparisons between documents of different lengths.
+
+Normalized frequency is calculated as:
+
+Occurrences per 1,000 words = (Keyword occurrences / Total document words) × 1,000
+
+These measurements are exploratory and do not independently establish policy compliance or implementation effectiveness.
+
 
 ## Research question
 How does Indiana University govern the collection, access, processing, sharing, and retention of student data across university-managed systems and third-party technology providers, and where do gaps in transparency or accountability emerge?
